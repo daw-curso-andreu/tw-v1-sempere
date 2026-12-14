@@ -49,7 +49,7 @@ const entradas = [
         >
           <span
             v-if="entrada.recomendada"
-            class="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-amber-300 px-4 py-1 text-xs font-bold uppercase tracking-wider text-indigo-950"
+            class="absolute -top-4 left-1/2 -translate-x-1/2 animate-pulse rounded-full bg-amber-300 px-4 py-1 text-xs font-bold uppercase tracking-wider text-indigo-950"
           >
             Recomendada
           </span>

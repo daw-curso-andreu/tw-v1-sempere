@@ -49,6 +49,13 @@ const enlaces = [
       >
         Consigue tu entrada
       </a>
+      <a
+        href="#cuenta-atras"
+        aria-label="Bajar a la cuenta atrás"
+        class="mt-12 animate-bounce text-3xl hover:text-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
+      >
+        ↓
+      </a>
     </div>
   </header>
 </template>
