@@ -15,14 +15,14 @@ const enlaces = [
     id="inicio"
     class="relative flex min-h-screen flex-col overflow-hidden bg-gradient-to-br from-fuchsia-600 via-purple-800 to-indigo-950 text-white"
   >
-    <nav class="flex items-center justify-between px-6 py-5 md:px-12" aria-label="Principal">
+    <nav class="flex items-center justify-between px-4 py-5 sm:px-6 md:px-12" aria-label="Principal">
       <a
         href="#inicio"
-        class="text-xl font-extrabold tracking-wide hover:text-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
+        class="whitespace-nowrap text-lg font-extrabold tracking-wide sm:text-xl hover:text-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
       >
         {{ festival.nombre }}
       </a>
-      <ul class="flex gap-4 text-sm font-medium sm:gap-8">
+      <ul class="flex gap-3 text-xs font-medium sm:gap-8 sm:text-sm">
         <li v-for="enlace in enlaces" :key="enlace.href">
           <a
             :href="enlace.href"
