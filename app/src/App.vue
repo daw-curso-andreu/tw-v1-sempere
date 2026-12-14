@@ -24,5 +24,5 @@ const festival = {
     <Programacion />
     <Entradas />
   </main>
-  <PieDePagina />
+  <PieDePagina :nombre="festival.nombre" />
 </template>
